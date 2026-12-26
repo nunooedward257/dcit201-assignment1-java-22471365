@@ -239,3 +239,14 @@ This assignment demonstrates the four major principles of Object-Oriented Progra
 4. Abstraction
 
 Each question is organised in its own folder and includes its Java source files, test program and individual README file.
+
+## Project Structure
+
+```text
+dcit201-assignment1-java-22471365/
+├── README.md
+├── .gitignore
+├── q1-encapsulation/
+├── q2-inheritance/
+├── q3-polymorphism/
+└── q4-abstraction/
